@@ -507,6 +507,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
   | Google & YouTube APIs — FlashData | https://flashdata.dev | Google web, news, image, shopping, video and places search; YouTube search, video/channel data, transcripts, captions, and video/audio downloads. | From $0.40/1,000 Google requests; $0.20/1,000 standard YouTube requests; $0.04/GB downloads (Business: $1,999/month). |
   | [SearchApi](https://www.searchapi.io/) | SearchApi - real-time JSON API to access 50+ SERP engines like Google, Bing, Baidu, YouTube, Amazon, and more. | 100 requests FREE |
   | Keenable | https://keenable.ai | Web search API for AI agents on its own index: ranked results with snippets and dates, plus page fetch as clean markdown | 100,000 requests/month FREE with an API key, then $4/1,000 |
+  | Suprsonic | https://suprsonic.ai/apis/search | Google web, News, Images, Shopping, Scholar and Maps results as JSON (organic results, People also ask, related searches, sitelinks, knowledge graph), plus page scraping to markdown, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
 
   
   
