@@ -105,6 +105,7 @@ If you’re looking for the most versatile solution for investigations, try OneQ
 | Plivo      | https://www.plivo.com/lookup/           | Determine carrier, number type, format, and country for any phone number worldwide | from $0.04 per request                        |
 | GetContact | https://github.com/kovinevmv/getcontact | Find info about user by phone number                                               | from $6,89 in months/100 requests             |
 | Veriphone  | https://veriphone.io/                   | Phone number validation & carrier lookup                                           | 1000 requests/month FREE                                          |
+| Suprsonic  | https://suprsonic.ai/apis/phone-verify | Phone number validation: format, country, line type (mobile, landline, VoIP), carrier and reachability, as REST and an MCP server | 25 credits FREE, then from $9 for 500 credits |
 
 
 ## Address/ZIP codes lookup
